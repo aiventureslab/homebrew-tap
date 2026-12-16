@@ -16,8 +16,5 @@ cask "devsweep" do
 
   app "DevSweep.app"
 
-  zap trash: [
-    "~/Library/Application Support/DevSweep",
-    "~/Library/Preferences/com.aiventureslab.devsweep.plist",
-  ]
+  zap trash: "~/Library/Preferences/com.aiventureslab.devsweep.plist"
 end
